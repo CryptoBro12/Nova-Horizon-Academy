@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrollment - Nova Horizon Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="./logo.png" alt="Nova Horizon Academy Logo">
+                <div class="school-branding">
+                    <h1>Nova Horizon Academy</h1>
+                    <p>Preparing Future Leaders</p>
+                </div>
+            </div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="our-school.html">Our School</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="student-life.html">Student Life</a></li>
+                    <li><a href="extracurricular.html">Extracurricular</a></li>
+                    <li><a href="enrollment.html">Enrollment</a></li>
+                    <li><a href="policies.html">Policies</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Student Enrollment</h1>
+                    <p>Begin your Nova Horizon Academy journey.</p>
+                    <p class="tagline">Complete our online enrollment form to apply for admission</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enrollment Form Section -->
+        <section>
+            <div class="container">
+                <!-- IMAGE PLACEHOLDER: students at front office | Replace src in enrollment.html -->
+                <div style="text-align: center; margin-bottom: var(--spacing-lg);">
+                    <img src="assets/images/placeholder.jpg" alt="Students at front office" class="responsive-img" style="max-width: 720px;">
+                </div>
+                <h2>Enrollment Application Form</h2>
+                <p style="text-align: center; color: var(--text-light); margin-bottom: var(--spacing-xl);">
+                    Please fill out all required fields marked with an asterisk (<span style="color: #dc2626;">*</span>)
+                </p>
+
+                <form id="enrollmentForm" class="enrollment-form">
+                    <!-- Student Information Section -->
+                    <fieldset class="form-section">
+                        <legend>Student Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name <span class="required">*</span></label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name <span class="required">*</span></label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dob">Date of Birth <span class="required">*</span></label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="grade">Grade Level <span class="required">*</span></label>
+                                <select id="grade" name="grade" required>
+                                    <option value="">Select Grade</option>
+                                    <option value="9">9th Grade</option>
+                                    <option value="10">10th Grade</option>
+                                    <option value="11">11th Grade</option>
+                                    <option value="12">12th Grade</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentEmail">Student Email <span class="required">*</span></label>
+                            <input type="email" id="studentEmail" name="studentEmail" required placeholder="student@example.com">
+                        </div>
+                    </fieldset>
+
+                    <!-- Parent/Guardian Information Section -->
+                    <fieldset class="form-section">
+                        <legend>Parent/Guardian Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guardianName">Parent/Guardian Name <span class="required">*</span></label>
+                                <input type="text" id="guardianName" name="guardianName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="relationship">Relationship <span class="required">*</span></label>
+                                <select id="relationship" name="relationship" required>
+                                    <option value="">Select Relationship</option>
+                                    <option value="parent">Parent</option>
+                                    <option value="guardian">Guardian</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guardianPhone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="guardianPhone" name="guardianPhone" pattern="[0-9\-\(\)\s\+]+" required placeholder="(512) 555-0847">
+                            </div>
+                            <div class="form-group">
+                                <label for="guardianEmail">Email Address <span class="required">*</span></label>
+                                <input type="email" id="guardianEmail" name="guardianEmail" required placeholder="parent@example.com">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Address Section -->
+                    <fieldset class="form-section">
+                        <legend>Address Information</legend>
+                        
+                        <div class="form-group">
+                            <label for="street">Street Address <span class="required">*</span></label>
+                            <input type="text" id="street" name="street" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City <span class="required">*</span></label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="state">State <span class="required">*</span></label>
+                                <input type="text" id="state" name="state" required placeholder="TX">
+                            </div>
+                            <div class="form-group">
+                                <label for="zip">Zip Code <span class="required">*</span></label>
+                                <input type="text" id="zip" name="zip" pattern="[0-9\-]+" required placeholder="78201">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Academic Information Section -->
+                    <fieldset class="form-section">
+                        <legend>Academic Information</legend>
+                        
+                        <div class="form-group">
+                            <label for="previousSchool">Previous School <span class="required">*</span></label>
+                            <input type="text" id="previousSchool" name="previousSchool" required placeholder="Previous school name">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Programs of Interest <span class="required">*</span></label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="programs" value="ap"> AP Track
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="programs" value="stem"> STEM
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="programs" value="business"> Business
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="programs" value="arts"> Arts
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="programs" value="athletics"> Athletics
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">Short Message / Notes</label>
+                            <textarea id="notes" name="notes" placeholder="Any additional information, special considerations, or questions..."></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- Emergency Contact Section -->
+                    <fieldset class="form-section">
+                        <legend>Emergency Contact</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="emergencyName">Emergency Contact Name <span class="required">*</span></label>
+                                <input type="text" id="emergencyName" name="emergencyName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="emergencyPhone">Emergency Contact Phone <span class="required">*</span></label>
+                                <input type="tel" id="emergencyPhone" name="emergencyPhone" pattern="[0-9\-\(\)\s\+]+" required placeholder="(512) 555-0000">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Documents Section -->
+                    <fieldset class="form-section">
+                        <legend>Required Documents</legend>
+                        <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: var(--spacing-md);">
+                            Upload digital copies of the following documents (PDF or image files, max 5MB each):
+                        </p>
+                        
+                        <div class="form-group">
+                            <label for="proofAddress">Proof of Address <span class="required">*</span></label>
+                            <small>Recent utility bill, lease, or mortgage statement</small>
+                            <input type="file" id="proofAddress" name="proofAddress" accept=".pdf,.jpg,.jpeg,.png" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="transcript">Transcript or Report Card <span class="required">*</span></label>
+                            <small>Most recent academic records</small>
+                            <input type="file" id="transcript" name="transcript" accept=".pdf,.jpg,.jpeg,.png" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="immunization">Immunization Records <span class="required">*</span></label>
+                            <small>Proof of current vaccinations</small>
+                            <input type="file" id="immunization" name="immunization" accept=".pdf,.jpg,.jpeg,.png" required>
+                        </div>
+                    </fieldset>
+
+                    <!-- Agreement Section -->
+                    <fieldset class="form-section">
+                        <legend>Agreement & Consent</legend>
+                        
+                        <div class="checkbox-label-large">
+                            <input type="checkbox" id="policyAgreement" name="policyAgreement" required>
+                            <label for="policyAgreement">
+                                I have read and agree to comply with Nova Horizon Academy's policies, including attendance requirements, 
+                                conduct standards, and academic integrity expectations. I understand the school's commitment to providing 
+                                a safe, inclusive learning environment and I support the values and mission of the academy.
+                                <span class="required">*</span>
+                            </label>
+                        </div>
+
+                        <div class="checkbox-label-large">
+                            <input type="checkbox" id="consentStatement" name="consentStatement" required>
+                            <label for="consentStatement">
+                                I certify that all information provided in this application is accurate and complete. I consent to 
+                                Nova Horizon Academy contacting me regarding this application and my student's enrollment.
+                                <span class="required">*</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <!-- Submit Button -->
+                    <div style="text-align: center; margin-top: var(--spacing-2xl); margin-bottom: var(--spacing-2xl);">
+                        <button type="submit" class="btn btn-primary" style="font-size: 1rem; padding: 0.75rem 2rem;">
+                            Submit Application
+                        </button>
+                        <p style="margin-top: var(--spacing-md); color: var(--text-light); font-size: 0.9rem;">
+                            This is a demo form. No data will be transmitted.
+                        </p>
+                    </div>
+                </form>
+
+                <!-- Success Message -->
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-content">
+                        <h3>✓ Application Submitted Successfully (Demo)</h3>
+                        <p>Thank you for your interest in Nova Horizon Academy! Your application has been received.</p>
+                        <p>Our admissions team will review your application and contact you within 5-7 business days.</p>
+                        <p style="margin-top: var(--spacing-lg); font-size: 0.9rem; color: var(--text-light);">
+                            <em>Note: This is a demonstration. No actual application data has been submitted.</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Information Section -->
+        <section style="background-color: var(--light-gray);">
+            <div class="container">
+                <h2>Enrollment FAQs</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>Application Timeline</h4>
+                        <p>We accept applications on a rolling basis. Early applications are encouraged as enrollment is limited by grade level and program requirements.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>After You Apply</h4>
+                        <p>Once submitted, your application will be reviewed by our admissions team. You may be invited for a campus tour or student interview as part of the process.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Required Documentation</h4>
+                        <p>We require proof of residence, academic records, and immunization documentation. These help us understand your student's background and ensure a safe environment.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Questions?</h4>
+                        <p>Contact our admissions office at (512) 555-0847 or email info@novahorizon.edu. We're happy to answer questions about enrollment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section style="background-color: var(--primary-blue); color: var(--white); padding: var(--spacing-2xl) 0;">
+            <div class="container" style="text-align: center;">
+                <h2 style="color: var(--white);">Ready to Join Our Community?</h2>
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl); color: rgba(255, 255, 255, 0.95);">
+                    Schedule a campus visit to experience Nova Horizon Academy firsthand.
+                </p>
+                <a href="contact.html" class="btn" style="background-color: var(--accent-blue); color: var(--white);">Schedule a Visit</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="our-school.html">Our School</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="student-life.html">Student Life</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Academics</h4>
+                    <ul>
+                        <li><a href="academics.html#pathways">Career Pathways</a></li>
+                        <li><a href="academics.html#support">Academic Support</a></li>
+                        <li><a href="academics.html#technology">Technology in Learning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+15125550847">(512) 555-0847</a></li>
+                        <li><a href="mailto:info@novahorizon.edu">info@novahorizon.edu</a></li>
+                        <li><a href="contact.html">Contact Form</a></li>
+                    </ul>
+                    <div class="socials" style="margin-top: var(--spacing-md);">
+                        <a href="#" aria-label="Facebook">F</a>
+                        <a href="#" aria-label="Twitter">T</a>
+                        <a href="#" aria-label="Instagram">I</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Monday–Friday<br>7:30 AM – 4:00 PM</p>
+                    <p>1750 Innovation Drive<br>Clearridge, TX 78201</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">&copy; 2026 Nova Horizon Academy. All rights reserved.</div>
+                <div class="disclaimer">
+                    <strong>Disclaimer:</strong> This is a fictional school website created for a Digital Information Technology class project. Nova Horizon Academy is not a real school and is not affiliated with any actual educational institution. This website is designed for educational purposes only.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        /**
+         * Enrollment Form Handler
+         */
+        document.getElementById('enrollmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate form
+            if (!this.checkValidity()) {
+                alert('Please fill in all required fields correctly.');
+                return;
+            }
+            
+            // Hide form and show success message
+            document.getElementById('enrollmentForm').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+            
+            // Scroll to success message
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
